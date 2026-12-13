@@ -69,10 +69,10 @@ Working on it!
 <summary>⚡ Recent GitHub Activity</summary>
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#178](https://github.com/D3OXY/unmerged/pull/178) in [D3OXY/unmerged](https://github.com/D3OXY/unmerged)
-2. 💪 Opened PR [#178](https://github.com/D3OXY/unmerged/pull/178) in [D3OXY/unmerged](https://github.com/D3OXY/unmerged)
-3. 🎉 Merged PR [#177](https://github.com/D3OXY/unmerged/pull/177) in [D3OXY/unmerged](https://github.com/D3OXY/unmerged)
-4. 💪 Opened PR [#177](https://github.com/D3OXY/unmerged/pull/177) in [D3OXY/unmerged](https://github.com/D3OXY/unmerged)
+1. 💪 Opened PR [#2681](https://github.com/UsefulSoftwareCo/executor/pull/2681) in [UsefulSoftwareCo/executor](https://github.com/UsefulSoftwareCo/executor)
+2. 🚀 Published release [Soundhop 0.4.1 Beta](https://github.com/D3OXY/soundhop/releases/tag/v0.4.1) in [D3OXY/soundhop](https://github.com/D3OXY/soundhop)
+3. 🎉 Merged PR [#178](https://github.com/D3OXY/unmerged/pull/178) in [D3OXY/unmerged](https://github.com/D3OXY/unmerged)
+4. 💪 Opened PR [#178](https://github.com/D3OXY/unmerged/pull/178) in [D3OXY/unmerged](https://github.com/D3OXY/unmerged)
 
 <!--END_SECTION:activity-->
 </details>
