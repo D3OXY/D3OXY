@@ -69,10 +69,10 @@ Working on it!
 <summary>⚡ Recent GitHub Activity</summary>
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#182](https://github.com/D3OXY/unmerged/pull/182) in [D3OXY/unmerged](https://github.com/D3OXY/unmerged)
-2. 💪 Opened PR [#182](https://github.com/D3OXY/unmerged/pull/182) in [D3OXY/unmerged](https://github.com/D3OXY/unmerged)
-3. 🎉 Merged PR [#181](https://github.com/D3OXY/unmerged/pull/181) in [D3OXY/unmerged](https://github.com/D3OXY/unmerged)
-4. 💪 Opened PR [#181](https://github.com/D3OXY/unmerged/pull/181) in [D3OXY/unmerged](https://github.com/D3OXY/unmerged)
+1. 🎉 Merged PR [#189](https://github.com/D3OXY/unmerged/pull/189) in [D3OXY/unmerged](https://github.com/D3OXY/unmerged)
+2. 🎉 Merged PR [#188](https://github.com/D3OXY/unmerged/pull/188) in [D3OXY/unmerged](https://github.com/D3OXY/unmerged)
+3. 🎉 Merged PR [#187](https://github.com/D3OXY/unmerged/pull/187) in [D3OXY/unmerged](https://github.com/D3OXY/unmerged)
+4. 💪 Opened PR [#189](https://github.com/D3OXY/unmerged/pull/189) in [D3OXY/unmerged](https://github.com/D3OXY/unmerged)
 
 <!--END_SECTION:activity-->
 </details>
